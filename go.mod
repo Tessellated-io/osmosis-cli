@@ -1,6 +1,6 @@
 module github.com/osmosis-labs/osmosis/v12
 
-go 1.18
+go 1.24.0
 
 require (
 	github.com/CosmWasm/wasmd v0.28.0-osmo-v12
@@ -54,7 +54,7 @@ require (
 
 require (
 	4d63.com/gochecknoglobals v0.1.0 // indirect
-	filippo.io/edwards25519 v1.0.0-beta.2 // indirect
+	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/99designs/go-keychain v0.0.0-20191008050251-8e49817e8af4 // indirect
 	github.com/99designs/keyring v1.2.1 // indirect
 	github.com/Antonboom/errname v0.1.7 // indirect
